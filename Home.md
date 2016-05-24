@@ -12,6 +12,8 @@ Again, thank you for being here.  All content that is here and is / will be comm
 
 [[Creating & Editing images]]
 
+[[Creating projects]]
+
 ### Basics
 
 [[The basic structure of this book]]
