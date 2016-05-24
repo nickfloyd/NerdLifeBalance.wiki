@@ -8,6 +8,8 @@ Again, thank you for being here.  All content that is here and is / will be comm
 
 [[Creating & editing chapters]]
 
+[[Creating & editing main pages]]
+
 [[Creating & Editing images]]
 
 ### Basics
