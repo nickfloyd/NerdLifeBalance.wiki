@@ -4,7 +4,7 @@
 
 [[Creating & editing main pages]]
 
-[[Creating & Editing images]]
+[[Creating & editing images]]
 
 [[Creating projects]]
 
