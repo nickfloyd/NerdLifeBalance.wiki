@@ -1,0 +1,23 @@
+### Creating content
+
+[[Creating & editing chapters]]
+
+[[Creating & Editing chapters]]
+
+[[Creating & Editing images]]
+
+### Basics
+
+[Creating issues](https://github.com/nickfloyd/NerdLifeBalance/blob/master/GUIDELINES_FOR_CONTRIBUTING.md#report-issues)
+
+[Submitting PRs](https://github.com/nickfloyd/NerdLifeBalance/blob/master/GUIDELINES_FOR_CONTRIBUTING.md#pull-requests)
+
+[Contributor Code of Conduct](https://github.com/nickfloyd/NerdLifeBalance/blob/master/GUIDELINES_FOR_CONTRIBUTING.md#contributor-code-of-conduct)
+
+### History
+
+[[About the project]]
+
+[[About the original author]]
+
+[[How the book was written and published]]
