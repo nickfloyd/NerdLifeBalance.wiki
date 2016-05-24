@@ -20,8 +20,6 @@
 
 ### History
 
-[[About the project]]
+[About the project](http://archcoder.com/nerd-life/)
 
-[[About the original author]]
-
-[[How the book was written and published]]
+[About the original author](http://archcoder.com/)
