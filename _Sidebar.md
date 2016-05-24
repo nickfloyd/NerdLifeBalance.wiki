@@ -6,6 +6,8 @@
 
 [[Creating & Editing images]]
 
+[[Creating projects]]
+
 ### Basics
 
 [[The basic structure of this book]]
