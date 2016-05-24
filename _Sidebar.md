@@ -2,6 +2,8 @@
 
 [[Creating & editing chapters]]
 
+[[Creating & editing main pages]]
+
 [[Creating & Editing images]]
 
 ### Basics
