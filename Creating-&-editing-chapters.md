@@ -1,5 +1,7 @@
 Chapters in the book represent a complete though or pathway to another (consider this while you're thinking about where to put your chapter).  They are generally 10-20 pages long and begin with a title and image to help anchor the reader. 
 
+**Note**: All text-based content in this book uses [markdown](https://daringfireball.net/projects/markdown/) for formatting. Since the book is always published to Leanpub first I generally try to go by the [docs they provide]( https://leanpub.com/help/manual#leanpub-auto-markdown-the-easiest-way-to-format-your-text-for-e-publishing) as a great starting point when wanting to format my content.
+
 ### Adding content to existing chapters 
 
 1. This is simply putting text on the page
