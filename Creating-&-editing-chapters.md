@@ -1,3 +1,5 @@
+Chapters in the book represent a complete though or pathway to another (consider this while you're thinking about where to put your chapter).  They are generally 10-20 pages long and begin with a title and image to help anchor the reader. 
+
 ### Adding content to existing chapters 
 
 1. This is simply putting text on the page
