@@ -8,6 +8,8 @@
 
 ### Basics
 
+[[The basic structure of this book]]
+
 [Creating issues](https://github.com/nickfloyd/NerdLifeBalance/blob/master/GUIDELINES_FOR_CONTRIBUTING.md#report-issues)
 
 [Submitting PRs](https://github.com/nickfloyd/NerdLifeBalance/blob/master/GUIDELINES_FOR_CONTRIBUTING.md#pull-requests)
