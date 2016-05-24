@@ -26,8 +26,6 @@ Again, thank you for being here.  All content that is here and is / will be comm
 
 ### History
 
-[[About the project]]
+[About the project](http://archcoder.com/nerd-life/)
 
-[[About the original author]]
-
-[[How the book was written and published]]
+[About the original author](http://archcoder.com/)
