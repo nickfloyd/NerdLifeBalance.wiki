@@ -1,4 +1,4 @@
-##Nerd Life Balance "how to" wiki
+## Nerd Life Balance "how to" wiki
 
 **Yes!**  You're interested in contributing to this work - that's really the only way we can truly open source our lives and experiences, it by sharing it with others!  I am super stoked that you're even here! He me continue the conversation about how we can share our excitement for all that we do.
 
